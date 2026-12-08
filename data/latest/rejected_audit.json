@@ -1,0 +1,393 @@
+[
+  {
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "The demand for frontier intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "New Ask Maps features to help with holiday travel and prep",
+    "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "The story of 14 re:Invent t-shirts",
+    "url": "https://www.allthingsdistributed.com/2026/11/the-story-of-14-reinvent-t-shirts.html?utm_campaign=inbound&utm_source=rss",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "Helion Needs You",
+    "url": "https://blog.samaltman.com/helion-needs-you",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "Art of play in the age of AI",
+    "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "How to choose the next safe step in application modernization",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "These are the gifts developers will actually want",
+    "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "The best things in open source are built together",
+    "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "AWS Weekly Roundup: AWS Nitro Sandboxes, AWS Emulator, and more (November 16, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-nitro-sandboxes-aws-emulator-and-more-november-16-2026/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "AWS Weekly Roundup: AgentCore Runtime V2, Amazon DynamoDB bulk put items, and more (November 9, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-agentcore-runtime-v2-amazon-dynamodb-bulk-put-items-and-more-november-9-2026/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "AWS Weekly Roundup: GPT-6.1 Terra on Bedrock, Step Functions as agent tools, and more (November 2, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-gpt-6-1-terra-on-bedrock-step-functions-as-agent-tools-and-more-november-2-2026/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "AWS Weekly Roundup: Amazon Polly Generative engine, TorchNeuron for Trainium, and more (October 26, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-amazon-polly-generative-engine-torchneuron-for-trainium-and-more-october-26-2026/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "AWS Weekly Roundup: AWS Lambda Web Functions, Amazon S3 on the Vercel Marketplace, and more (October 19, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-lambda-web-functions-amazon-s3-on-the-vercel-marketplace-and-more-october-19-2026/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "AWS Weekly Roundup: Prime Day 2026 by the numbers, Claude Haiku 5.5, Amazon Nova 2.5 Sonic, and more (October 13, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-prime-day-2026-by-the-numbers-claude-haiku-5-5-amazon-nova-2-5-sonic-and-more-october-13-2026/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+    "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "They are vibecoding in the field",
+    "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Small acts of kindness matter more than you think (2023)",
+    "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Critical Vulnerability Chain in TeamViewer Clients",
+    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+    "url": "https://defyallchallenges.com/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+    "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "GitHub needs collective moderation primitives",
+    "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Tesla and SpaceX end talks over merger",
+    "url": "https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "So all software is free as in money now?",
+    "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+    "url": "https://www.int08h.com/post/p-256-obituary/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "A Better UTF-8 Automaton",
+    "url": "https://orlp.net/blog/utf8-dfa/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Disruption with GitHub Actions",
+    "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+    "url": "https://wasmdroid.dev/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Materia-UI: A Final Fantasy VII UI component library",
+    "url": "https://www.materia-ui.com/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Anonymous Lean proof of resolution of singularities",
+    "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+    "reason": "URL_VERIFICATION_FAILED"
+  },
+  {
+    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "The Flattening of Culture Enters the A.I. Era",
+    "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "The smooth 4D Poincaré conjecture is false",
+    "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Bento: Take Software Apart",
+    "url": "https://takeitapart.app/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "When your kids cut snowflakes this December, teach them prime factorization",
+    "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
+    "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+    "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Little Snitch 7 is available",
+    "url": "https://www.obdev.at/products/littlesnitch/index.html",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Chess Openings",
+    "url": "https://chess-visualization.joshuadam.com/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Visited Links Are Purple",
+    "url": "https://dbushell.com/2026/11/16/visited-links/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "If you use Tokio, you should override the default allocator",
+    "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Show HN: Low-Poly Version of Helsinki",
+    "url": "https://helsinki.catjam.fi/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Making open-source models reliable research assistants for mathematicians",
+    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+    "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Electronic hardware design rules",
+    "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+    "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+    "url": "https://chetaslua.github.io/pelican-ride/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "The software industry was built on a capability gap that no longer exists",
+    "url": "https://blog.con.rs/2026/12/02/capability-gap.html",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "How fast can you break an elliptic curve?",
+    "url": "https://ecdlp.live/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+    "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "NSA weighing restrictions on AI-powered cryptography work",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Show HN: German Enigma Machine Walkthrough",
+    "url": "https://raemond.com/enigma/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Cracking the cryptogram in a Zürich law firm's window",
+    "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Using Kindle Paperwhite first gen (5th gen) in 2026",
+    "url": "https://issei.space/blog/kindle-paperwhite-5th-gen-2026/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+    "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "I randomly started caring about coconut water",
+    "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Local models are good enough now",
+    "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "A Wave of Data Leaks in Japan Comes from a Single Marketing Tool",
+    "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+    "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Intellectual Debt After Generative AI",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "Making Generative Protein Language Models Faster and Less Repetitive with Post-Training",
+    "url": "https://arxiv.org/abs/2612.06694",
+    "reason": "UNCORROBORATED_SUPERLATIVE_CLAIM",
+    "claims": [
+      "25x",
+      "7%"
+    ]
+  },
+  {
+    "title": "Sora update #1",
+    "url": "https://blog.samaltman.com/sora-update-number-1",
+    "reason": "UNCORROBORATED_SUPERLATIVE_CLAIM",
+    "claims": []
+  },
+  {
+    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "reason": "UNCORROBORATED_SUPERLATIVE_CLAIM",
+    "claims": []
+  }
+]
