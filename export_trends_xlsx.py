@@ -18,10 +18,10 @@ COLS = [
     "trend_id", "published_date", "published_month", "category", "sub_topic",
     "what_is_affected", "impact_score", "impact_tier",
     "verification_status", "cross_verification_status", "corroborating_sources", "claims_detected",
-    "source", "domain", "title", "what_is_new_and_how_it_works",
+    "source", "domain", "title", "problem_it_solves", "what_is_new_and_how_it_works",
     "community_score", "url", "fetched_at",
 ]
-WRAP_COLS = {"title", "what_is_new_and_how_it_works"}
+WRAP_COLS = {"title", "problem_it_solves", "what_is_new_and_how_it_works"}
 
 
 def impact_tier(score: int) -> str:
@@ -47,6 +47,23 @@ def sub_topic(title: str, summary: str) -> str:
         if any(k in text for k in kws):
             return label
     return "General Tech"
+
+
+def infer_problem_solved(title: str, summary: str) -> str:
+    clean = summary.replace("Announce Type: new Abstract:", "").strip()
+    if not clean:
+        return title
+    sentences = [s.strip() for s in clean.replace("\n", " ").split(". ") if len(s.strip()) > 25]
+    problem_kws = (
+        "solve", "address", "reduc", "eliminat", "prevent", "enabl", "improv",
+        "allow", "overcom", "bottleneck", "challeng", "without", "mitigat",
+        "protect", "faster", "latency", "memory", "cost", "scale", "secure",
+    )
+    for s in sentences:
+        if any(k in s.lower() for k in problem_kws):
+            return (s if s.endswith(".") else s + ".")[:280]
+    first = sentences[0] if sentences else clean[:260]
+    return (first if first.endswith(".") else first + ".")[:280]
 
 
 def infer_affected(title: str, source: str, category: str) -> str:
@@ -98,6 +115,7 @@ def build_workbook(data_dir: Path) -> Path:
             source_str,
             (urlparse(url).hostname or "").replace("www.", ""),
             title_str,
+            infer_problem_solved(title_str, summary),
             summary,
             int(it.get("community_score") or 0),
             url,

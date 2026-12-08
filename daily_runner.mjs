@@ -39,7 +39,15 @@ function buildTelegramSummary() {
     .sort((a, b) => b[1] - a[1])
     .map(([k, v]) => `${k}: ${v}`)
     .join(" | ");
-  const order = ["AI & Models", "Systems, Cloud & Computing", "Dev & Open Source", "AI + Cybersecurity", "Cybersecurity"];
+  const order = [
+    "AI & ML",
+    "Computer Science & Research",
+    "Hardware, Chips & Quantum",
+    "Databases, Cloud & Distributed Systems",
+    "Web, Languages & Dev Tools",
+    "Robotics & Physical Computing",
+    "Cybersecurity",
+  ];
   const picked = [];
   for (const cat of order) {
     const top = items.find((it) => it.category === cat);

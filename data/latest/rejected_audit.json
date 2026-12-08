@@ -20,11 +20,6 @@
     "reason": "MARKETING_OR_PR_FLUFF"
   },
   {
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-    "reason": "MARKETING_OR_PR_FLUFF"
-  },
-  {
     "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
     "reason": "MARKETING_OR_PR_FLUFF"
@@ -45,38 +40,13 @@
     "reason": "MARKETING_OR_PR_FLUFF"
   },
   {
-    "title": "The story of 14 re:Invent t-shirts",
-    "url": "https://www.allthingsdistributed.com/2026/11/the-story-of-14-reinvent-t-shirts.html?utm_campaign=inbound&utm_source=rss",
-    "reason": "MARKETING_OR_PR_FLUFF"
-  },
-  {
-    "title": "Lenny's Podcast: Coding is solved—now what do we do?",
-    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-    "reason": "MARKETING_OR_PR_FLUFF"
-  },
-  {
     "title": "Helion Needs You",
     "url": "https://blog.samaltman.com/helion-needs-you",
     "reason": "MARKETING_OR_PR_FLUFF"
   },
   {
-    "title": "Art of play in the age of AI",
-    "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
-    "reason": "MARKETING_OR_PR_FLUFF"
-  },
-  {
-    "title": "How to choose the next safe step in application modernization",
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-    "reason": "MARKETING_OR_PR_FLUFF"
-  },
-  {
-    "title": "These are the gifts developers will actually want",
-    "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-    "reason": "MARKETING_OR_PR_FLUFF"
-  },
-  {
-    "title": "The best things in open source are built together",
-    "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+    "title": "Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead",
+    "url": "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/",
     "reason": "MARKETING_OR_PR_FLUFF"
   },
   {
@@ -105,13 +75,28 @@
     "reason": "MARKETING_OR_PR_FLUFF"
   },
   {
-    "title": "AWS Weekly Roundup: AWS Lambda Web Functions, Amazon S3 on the Vercel Marketplace, and more (October 19, 2026)",
-    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-aws-lambda-web-functions-amazon-s3-on-the-vercel-marketplace-and-more-october-19-2026/",
+    "title": "The story of 14 re:Invent t-shirts",
+    "url": "https://www.allthingsdistributed.com/2026/11/the-story-of-14-reinvent-t-shirts.html?utm_campaign=inbound&utm_source=rss",
     "reason": "MARKETING_OR_PR_FLUFF"
   },
   {
-    "title": "AWS Weekly Roundup: Prime Day 2026 by the numbers, Claude Haiku 5.5, Amazon Nova 2.5 Sonic, and more (October 13, 2026)",
-    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-prime-day-2026-by-the-numbers-claude-haiku-5-5-amazon-nova-2-5-sonic-and-more-october-13-2026/",
+    "title": "Art of play in the age of AI",
+    "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "How to choose the next safe step in application modernization",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "These are the gifts developers will actually want",
+    "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+    "reason": "MARKETING_OR_PR_FLUFF"
+  },
+  {
+    "title": "The best things in open source are built together",
+    "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
     "reason": "MARKETING_OR_PR_FLUFF"
   },
   {
@@ -190,13 +175,13 @@
     "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
   },
   {
-    "title": "Disruption with GitHub Actions",
-    "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+    "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+    "url": "https://wasmdroid.dev/",
     "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
   },
   {
-    "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-    "url": "https://wasmdroid.dev/",
+    "title": "Disruption with GitHub Actions",
+    "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
     "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
   },
   {
@@ -210,18 +195,13 @@
     "reason": "URL_VERIFICATION_FAILED"
   },
   {
-    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "title": "The smooth 4D Poincaré conjecture is false",
+    "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
     "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
   },
   {
     "title": "The Flattening of Culture Enters the A.I. Era",
     "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
-  },
-  {
-    "title": "The smooth 4D Poincaré conjecture is false",
-    "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
     "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
   },
   {
@@ -232,6 +212,16 @@
   {
     "title": "When your kids cut snowflakes this December, teach them prime factorization",
     "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
+    "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
+  },
+  {
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "reason": "URL_VERIFICATION_FAILED"
+  },
+  {
+    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
     "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
   },
   {
@@ -265,13 +255,13 @@
     "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
   },
   {
-    "title": "If you use Tokio, you should override the default allocator",
-    "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+    "title": "Show HN: Low-Poly Version of Helsinki",
+    "url": "https://helsinki.catjam.fi/",
     "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
   },
   {
-    "title": "Show HN: Low-Poly Version of Helsinki",
-    "url": "https://helsinki.catjam.fi/",
+    "title": "If you use Tokio, you should override the default allocator",
+    "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
     "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
   },
   {
@@ -310,13 +300,13 @@
     "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
   },
   {
-    "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-    "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+    "title": "NSA weighing restrictions on AI-powered cryptography work",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
     "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
   },
   {
-    "title": "NSA weighing restrictions on AI-powered cryptography work",
-    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+    "url": "https://www.cnas.org/publications/reports/sovereign-agents",
     "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
   },
   {
@@ -368,15 +358,6 @@
     "title": "Intellectual Debt After Generative AI",
     "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
     "reason": "NON_PRIMARY_OR_UNTRUSTED_DOMAIN"
-  },
-  {
-    "title": "Making Generative Protein Language Models Faster and Less Repetitive with Post-Training",
-    "url": "https://arxiv.org/abs/2612.06694",
-    "reason": "UNCORROBORATED_SUPERLATIVE_CLAIM",
-    "claims": [
-      "25x",
-      "7%"
-    ]
   },
   {
     "title": "Sora update #1",

@@ -14,46 +14,64 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, "data");
 const UA = "zipydo-verified-tech-trends/1.0 (+official-rss-and-kev)";
 const TIMEOUT_MS = 20_000;
-const MAX_PER_FEED = 30;
+const MAX_PER_FEED = 15;
 
 const OFFICIAL_RSS_FEEDS = [
-  // Official AI Labs & Research
-  { name: "OpenAI News", url: "https://openai.com/news/rss.xml", defaultCat: "AI & Models" },
-  { name: "Google DeepMind (Demis Hassabis)", url: "https://deepmind.google/blog/rss.xml", defaultCat: "AI & Models" },
-  { name: "Google AI Blog", url: "https://blog.google/technology/ai/rss/", defaultCat: "AI & Models" },
-  { name: "Hugging Face Blog", url: "https://huggingface.co/blog/feed.xml", defaultCat: "AI & Models" },
-  { name: "Apple ML Research", url: "https://machinelearning.apple.com/rss.xml", defaultCat: "AI & Models" },
-  { name: "NVIDIA Developer", url: "https://developer.nvidia.com/blog/feed/", defaultCat: "AI & Models" },
-  { name: "arXiv cs.AI", url: "https://rss.arxiv.org/rss/cs.AI", defaultCat: "AI & Models", maxItems: 25 },
-  { name: "arXiv cs.CR (Security)", url: "https://rss.arxiv.org/rss/cs.CR", defaultCat: "Cybersecurity", maxItems: 25 },
-  // Software, AI & Security Big Shots (Official Personal Blogs)
-  { name: "Sam Altman (OpenAI CEO)", url: "https://blog.samaltman.com/posts.atom", defaultCat: "AI & Models" },
-  { name: "Andrej Karpathy", url: "https://karpathy.github.io/feed.xml", defaultCat: "AI & Models" },
-  { name: "Simon Willison (AI Engineering)", url: "https://simonwillison.net/atom/everything/", defaultCat: "AI & Models" },
-  { name: "Werner Vogels (Amazon CTO)", url: "https://www.allthingsdistributed.com/atom.xml", defaultCat: "Systems, Cloud & Computing" },
-  { name: "Martin Fowler (Software Architecture)", url: "https://martinfowler.com/feed.atom", defaultCat: "Dev & Open Source" },
-  { name: "Bruce Schneier (Security)", url: "https://www.schneier.com/feed/atom/", defaultCat: "Cybersecurity" },
-  { name: "Krebs on Security", url: "https://krebsonsecurity.com/feed/", defaultCat: "Cybersecurity" },
-  { name: "Vitalik Buterin (Cryptography/Systems)", url: "https://vitalik.eth.limo/feed.xml", defaultCat: "Systems, Cloud & Computing" },
-  // Official Cybersecurity & Government Advisories
-  { name: "CISA Advisories", url: "https://www.cisa.gov/cybersecurity-advisories/all.xml", defaultCat: "Cybersecurity", status: "VERIFIED_CISA_ADVISORY" },
-  { name: "Google Project Zero", url: "https://googleprojectzero.blogspot.com/feeds/posts/default", defaultCat: "Cybersecurity" },
-  // Big Tech Engineering, Cloud & Core Computing (technical feeds only — no PR blogs)
-  { name: "AWS Official Blog", url: "https://aws.amazon.com/blogs/aws/feed/", defaultCat: "Systems, Cloud & Computing" },
-  { name: "Meta Engineering (Mark Zuckerberg)", url: "https://engineering.fb.com/feed/", defaultCat: "Systems, Cloud & Computing" },
-  { name: "Cloudflare Official Blog", url: "https://blog.cloudflare.com/rss/", defaultCat: "Systems, Cloud & Computing" },
-  { name: "GitHub Official Blog", url: "https://github.blog/feed/", defaultCat: "Dev & Open Source" },
-  { name: "Kubernetes Official Blog", url: "https://kubernetes.io/feed.xml", defaultCat: "Systems, Cloud & Computing" },
-  { name: "Linux Kernel Releases (Linus Torvalds)", url: "https://www.kernel.org/feeds/kdist.xml", defaultCat: "Systems, Cloud & Computing" },
-  { name: "Rust Official Blog", url: "https://blog.rust-lang.org/feed.xml", defaultCat: "Dev & Open Source" },
+  // AI & ML Labs & Leaders
+  { name: "OpenAI News", url: "https://openai.com/news/rss.xml", defaultCat: "AI & ML" },
+  { name: "Google DeepMind (Demis Hassabis)", url: "https://deepmind.google/blog/rss.xml", defaultCat: "AI & ML" },
+  { name: "Google AI Blog", url: "https://blog.google/technology/ai/rss/", defaultCat: "AI & ML" },
+  { name: "Hugging Face Blog", url: "https://huggingface.co/blog/feed.xml", defaultCat: "AI & ML" },
+  { name: "Apple ML Research", url: "https://machinelearning.apple.com/rss.xml", defaultCat: "AI & ML" },
+  { name: "NVIDIA Developer", url: "https://developer.nvidia.com/blog/feed/", defaultCat: "AI & ML" },
+  { name: "Sam Altman (OpenAI CEO)", url: "https://blog.samaltman.com/posts.atom", defaultCat: "AI & ML" },
+  { name: "Andrej Karpathy", url: "https://karpathy.github.io/feed.xml", defaultCat: "AI & ML" },
+  { name: "Simon Willison (AI Engineering)", url: "https://simonwillison.net/atom/everything/", defaultCat: "AI & ML" },
+  { name: "arXiv cs.AI", url: "https://rss.arxiv.org/rss/cs.AI", defaultCat: "AI & ML", maxItems: 10 },
+  // Computer Science, Software Engineering & Broad Tech Research
+  { name: "MIT News Computing", url: "https://news.mit.edu/topic/mitcomputers-rss.xml", defaultCat: "Computer Science & Research" },
+  { name: "IEEE Spectrum Computing", url: "https://spectrum.ieee.org/feeds/topic/computing.rss", defaultCat: "Computer Science & Research" },
+  { name: "arXiv cs.SE (Software Eng)", url: "https://rss.arxiv.org/rss/cs.SE", defaultCat: "Computer Science & Research", maxItems: 10 },
+  // Hardware, Chips, Quantum & Robotics
+  { name: "arXiv cs.AR (Hardware Arch)", url: "https://rss.arxiv.org/rss/cs.AR", defaultCat: "Hardware, Chips & Quantum", maxItems: 10 },
+  { name: "arXiv quant-ph (Quantum)", url: "https://rss.arxiv.org/rss/quant-ph", defaultCat: "Hardware, Chips & Quantum", maxItems: 10 },
+  { name: "Linux Kernel Releases (Linus Torvalds)", url: "https://www.kernel.org/feeds/kdist.xml", defaultCat: "Hardware, Chips & Quantum" },
+  { name: "arXiv cs.RO (Robotics)", url: "https://rss.arxiv.org/rss/cs.RO", defaultCat: "Robotics & Physical Computing", maxItems: 10 },
+  // Databases, Cloud & Distributed Systems
+  { name: "PostgreSQL Official News", url: "https://www.postgresql.org/news.rss", defaultCat: "Databases, Cloud & Distributed Systems" },
+  { name: "arXiv cs.DB (Databases)", url: "https://rss.arxiv.org/rss/cs.DB", defaultCat: "Databases, Cloud & Distributed Systems", maxItems: 10 },
+  { name: "arXiv cs.DC (Distributed)", url: "https://rss.arxiv.org/rss/cs.DC", defaultCat: "Databases, Cloud & Distributed Systems", maxItems: 10 },
+  { name: "AWS Official Blog", url: "https://aws.amazon.com/blogs/aws/feed/", defaultCat: "Databases, Cloud & Distributed Systems" },
+  { name: "Kubernetes Official Blog", url: "https://kubernetes.io/feed.xml", defaultCat: "Databases, Cloud & Distributed Systems" },
+  { name: "CNCF Official Blog", url: "https://www.cncf.io/feed/", defaultCat: "Databases, Cloud & Distributed Systems" },
+  { name: "Cloudflare Official Blog", url: "https://blog.cloudflare.com/rss/", defaultCat: "Databases, Cloud & Distributed Systems" },
+  { name: "Meta Engineering (Mark Zuckerberg)", url: "https://engineering.fb.com/feed/", defaultCat: "Databases, Cloud & Distributed Systems" },
+  { name: "Netflix TechBlog", url: "https://netflixtechblog.com/feed", defaultCat: "Databases, Cloud & Distributed Systems" },
+  { name: "Werner Vogels (Amazon CTO)", url: "https://www.allthingsdistributed.com/atom.xml", defaultCat: "Databases, Cloud & Distributed Systems" },
+  { name: "Vitalik Buterin (Cryptography/Systems)", url: "https://vitalik.eth.limo/feed.xml", defaultCat: "Databases, Cloud & Distributed Systems" },
+  // Web, Browsers, Languages & Dev Tools
+  { name: "V8 JS Engine Blog", url: "https://v8.dev/blog.atom", defaultCat: "Web, Languages & Dev Tools" },
+  { name: "Mozilla Hacks", url: "https://hacks.mozilla.org/feed/", defaultCat: "Web, Languages & Dev Tools" },
+  { name: "Go Official Blog", url: "https://go.dev/blog/feed.atom", defaultCat: "Web, Languages & Dev Tools" },
+  { name: "Python Insider", url: "https://blog.python.org/feeds/posts/default", defaultCat: "Web, Languages & Dev Tools" },
+  { name: "Node.js Official Blog", url: "https://nodejs.org/en/feed/blog.xml", defaultCat: "Web, Languages & Dev Tools" },
+  { name: "Rust Official Blog", url: "https://blog.rust-lang.org/feed.xml", defaultCat: "Web, Languages & Dev Tools" },
+  { name: "GitHub Official Blog", url: "https://github.blog/feed/", defaultCat: "Web, Languages & Dev Tools" },
+  { name: "Martin Fowler (Software Architecture)", url: "https://martinfowler.com/feed.atom", defaultCat: "Web, Languages & Dev Tools" },
+  // Cybersecurity (balanced slice, capped at 10 each)
+  { name: "CISA Advisories", url: "https://www.cisa.gov/cybersecurity-advisories/all.xml", defaultCat: "Cybersecurity", status: "VERIFIED_CISA_ADVISORY", maxItems: 10 },
+  { name: "Google Project Zero", url: "https://googleprojectzero.blogspot.com/feeds/posts/default", defaultCat: "Cybersecurity", maxItems: 10 },
+  { name: "arXiv cs.CR (Security)", url: "https://rss.arxiv.org/rss/cs.CR", defaultCat: "Cybersecurity", maxItems: 10 },
+  { name: "Bruce Schneier (Security)", url: "https://www.schneier.com/feed/atom/", defaultCat: "Cybersecurity", maxItems: 10 },
+  { name: "Krebs on Security", url: "https://krebsonsecurity.com/feed/", defaultCat: "Cybersecurity", maxItems: 10 },
 ];
 
 const OFFICIAL_GITHUB_ORGS = [
-  { org: "xai-org", label: "xAI Official GitHub (Elon Musk)", defaultCat: "AI & Models" },
-  { org: "anthropics", label: "Anthropic Official GitHub (Dario Amodei)", defaultCat: "AI & Models" },
-  { org: "openai", label: "OpenAI Official GitHub", defaultCat: "AI & Models" },
-  { org: "deepseek-ai", label: "DeepSeek Official GitHub", defaultCat: "AI & Models" },
-  { org: "meta-llama", label: "Meta Llama Official GitHub", defaultCat: "AI & Models" },
+  { org: "xai-org", label: "xAI Official GitHub (Elon Musk)", defaultCat: "AI & ML" },
+  { org: "anthropics", label: "Anthropic Official GitHub (Dario Amodei)", defaultCat: "AI & ML" },
+  { org: "openai", label: "OpenAI Official GitHub", defaultCat: "AI & ML" },
+  { org: "deepseek-ai", label: "DeepSeek Official GitHub", defaultCat: "AI & ML" },
+  { org: "meta-llama", label: "Meta Llama Official GitHub", defaultCat: "AI & ML" },
 ];
 
 const TRUSTED_PRIMARY_DOMAINS = [
@@ -80,8 +98,12 @@ const STOPWORDS = new Set([
   "introducing", "announcing", "new", "how", "why", "can", "are", "was", "were", "not", "all", "our",
   "official", "blog", "news", "release", "update", "model", "models", "system", "systems", "data",
 ]);
-const AI_RE = /\b(ai|llm|gpt|claude|gemini|model|neural|transformer|diffusion|agent|reasoning|inference|weights|multimodal|copilot|benchmark|pytorch|cuda)\b/i;
-const SEC_RE = /\b(cve-\d{4}|zero-?day|vulnerab|exploit|ransomware|malware|cyber|security|breach|prompt injection|jailbreak|sandbox|auth|cryptograph|tls|advisory|kev|patch)\b/i;
+const AI_RE = /\b(ai|llm|gpt|claude|gemini|neural|transformer|diffusion|agentic|reasoning|inference|weights|multimodal|pytorch|machine learning)\b/i;
+const SEC_RE = /\b(cve-\d{4}|zero-?day|vulnerab|exploit|ransomware|malware|cybersecurity|breach|prompt injection|jailbreak|advisory|kev)\b/i;
+const HW_QUANTUM_RE = /\b(quantum|qubit|silicon|chip|gpu|npu|fpga|asic|semiconductor|risc-?v|processor|microarchitecture|kernel)\b/i;
+const ROBOTICS_RE = /\b(robot|robotics|humanoid|autonomous vehicle|manipulation|actuator|drone|embodied)\b/i;
+const DB_CLOUD_RE = /\b(postgres|database|sql|distributed|kubernetes|docker|cloud|consensus|storage engine|serverless|streaming)\b/i;
+const WEB_DEV_RE = /\b(javascript|typescript|v8|wasm|webassembly|browser|css|html|python|golang|rust|compiler|node\.js|sdk)\b/i;
 const BREAKTHROUGH_RE = /\b(introducing|announcing|launch|release|breakthrough|open-?source|open-?weight|state-of-the-art|zero-?day|cve-\d{4}|10x|100x|new architecture|quantum|kernel|gpu|chip|reasoning|agentic|general availability)\b/i;
 
 function decodeEntities(str = "") {
@@ -108,13 +130,16 @@ function isTrustedDomain(urlStr) {
 }
 
 function classify(title, summary, fallback) {
+  // Keep explicit domain feed categories unless a strong title signal overrides them.
+  if (fallback && fallback !== "General Tech") return fallback;
   const text = `${title} ${summary}`;
-  const isAi = AI_RE.test(text);
-  const isSec = SEC_RE.test(text);
-  if (isAi && isSec) return "AI + Cybersecurity";
-  if (isSec) return "Cybersecurity";
-  if (isAi) return "AI & Models";
-  return fallback;
+  if (ROBOTICS_RE.test(text)) return "Robotics & Physical Computing";
+  if (HW_QUANTUM_RE.test(text)) return "Hardware, Chips & Quantum";
+  if (DB_CLOUD_RE.test(text)) return "Databases, Cloud & Distributed Systems";
+  if (WEB_DEV_RE.test(text)) return "Web, Languages & Dev Tools";
+  if (SEC_RE.test(text)) return "Cybersecurity";
+  if (AI_RE.test(text)) return "AI & ML";
+  return "Computer Science & Research";
 }
 
 function scoreImpact({ title, summary, publishedAt, communityScore = 0 }) {
@@ -275,7 +300,7 @@ async function fetchVerifiedCommunityHN(rejectedLog) {
       title: s.title,
       url: s.url,
       source: `Hacker News (Verified Primary: ${new URL(s.url).hostname})`,
-      category: classify(s.title, "", "Systems, Cloud & Computing"),
+      category: classify(s.title, "", "General Tech"),
       published_at: s.time ? new Date(s.time * 1000).toISOString() : "",
       verification_status: "VERIFIED_COMMUNITY_PRIMARY_DOMAIN",
       community_score: s.score,
@@ -426,9 +451,9 @@ async function main() {
     );
   }
 
-  // 2. CISA KEV official JSON catalog (latest 20, balanced with other feeds)
+  // 2. CISA KEV official JSON catalog (latest 10, balanced with all other tech domains)
   try {
-    rawItems.push(...(await fetchCisaKev(20)));
+    rawItems.push(...(await fetchCisaKev(10)));
   } catch (err) {
     feedErrors.push(`CISA KEV Catalog: ${err.message}`);
   }
