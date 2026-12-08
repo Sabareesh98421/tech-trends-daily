@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a single-sheet Excel workbook (Verified_Tech_Trends) from verified_tech_trends.json."""
+"""Build a single-sheet Excel workbook (Verified_Tech_Trends) strictly from script-extracted source data (zero AI, zero generic fallbacks)."""
 
 from __future__ import annotations
 
@@ -15,65 +15,35 @@ HEADER_FILL = PatternFill("solid", fgColor="1F4E78")
 LINK_FONT = Font(color="0563C1", underline="single")
 
 COLS = [
-    "trend_id", "published_date", "published_month", "category", "sub_topic",
-    "what_is_affected", "impact_score", "impact_tier",
-    "verification_status", "cross_verification_status", "corroborating_sources", "claims_detected",
-    "source", "domain", "title", "problem_it_solves", "what_is_new_and_how_it_works",
+    "published_date", "category", "source", "domain",
+    "title", "summary", "problem_statement", "affected_entity",
+    "claims_detected", "cross_verification_status", "corroborating_sources",
     "community_score", "url", "fetched_at",
 ]
-WRAP_COLS = {"title", "problem_it_solves", "what_is_new_and_how_it_works"}
+WRAP_COLS = {"title", "summary", "problem_statement"}
 
 
-def impact_tier(score: int) -> str:
-    if score >= 85:
-        return "Breakthrough / Critical"
-    if score >= 70:
-        return "High"
-    return "Notable"
-
-
-def sub_topic(title: str, summary: str) -> str:
-    text = f"{title} {summary}".lower()
-    checks = [
-        ("Post-Quantum Cryptography", ("post-quantum", "quantum", "cryptograph")),
-        ("Agentic AI & Tools", ("agent", "tool retrieval", "mid-conversation")),
-        ("Zero-Day / Active Exploit (CVE)", ("cve-", "zero-day", "exploit", "kev")),
-        ("LLM Reasoning & Models", ("llm", "reasoning", "open-weight", "model", "diffusion")),
-        ("Cloud & Kubernetes", ("kubernetes", "cloudflare", "cloud", "azure", "node swap")),
-        ("AppSec & Secrets", ("secret", "authorization", "authentication", "injection", "disclosure")),
-        ("Dev & Languages", ("rust", "github", "open-source", "kernel", "compiler")),
-    ]
-    for label, kws in checks:
-        if any(k in text for k in kws):
-            return label
-    return "General Tech"
-
-
-def infer_problem_solved(title: str, summary: str) -> str:
+def extract_problem_sentence(summary: str) -> str:
     clean = summary.replace("Announce Type: new Abstract:", "").strip()
     if not clean:
-        return title
+        return ""
     sentences = [s.strip() for s in clean.replace("\n", " ").split(". ") if len(s.strip()) > 25]
     problem_kws = (
-        "solve", "address", "reduc", "eliminat", "prevent", "enabl", "improv",
-        "allow", "overcom", "bottleneck", "challeng", "without", "mitigat",
-        "protect", "faster", "latency", "memory", "cost", "scale", "secure",
+        "solve", "address", "reduc", "eliminat", "prevent", "bottleneck",
+        "challeng", "mitigat", "vulnerab", "allows an", "fails to", "without",
     )
     for s in sentences:
         if any(k in s.lower() for k in problem_kws):
             return (s if s.endswith(".") else s + ".")[:280]
-    first = sentences[0] if sentences else clean[:260]
-    return (first if first.endswith(".") else first + ".")[:280]
+    return ""
 
 
-def infer_affected(title: str, source: str, category: str) -> str:
-    if ":" in title and title.startswith("CVE-"):
-        part = title.split(":", 1)[1].split("—", 1)[0].strip()
-        if part:
-            return part
-    if "/" in title and "GitHub" in source:
+def extract_affected_entity(title: str, source: str) -> str:
+    if title.startswith("CVE-") and ":" in title:
+        return title.split(":", 1)[1].split("—", 1)[0].strip()
+    if "GitHub" in source and "/" in title and ":" in title:
         return title.split(":", 1)[0].strip()
-    return f"{source.split('(')[0].strip()} / {category}"
+    return ""
 
 
 def build_workbook(data_dir: Path) -> Path:
@@ -94,29 +64,24 @@ def build_workbook(data_dir: Path) -> Path:
     for idx, it in enumerate(items, start=1):
         pub = str(it.get("published_at") or "")
         url = str(it.get("url") or "")
-        score = int(it.get("impact_score") or 0)
+        title_str = str(it.get("title") or "")
+        source_str = str(it.get("source") or "")
         summary = str(it.get("summary") or "").strip()
-        title_str = str(it.get("title", ""))
-        source_str = str(it.get("source", ""))
-        cat_str = str(it.get("category", ""))
+        claims = str(it.get("claims_detected") or "")
+        corr = str(it.get("corroborating_sources") or "")
+
         row_vals = [
-            f"TRD-{idx:03d}",
             pub[:10] if len(pub) >= 10 else "",
-            pub[:7] if len(pub) >= 7 else "",
-            cat_str,
-            sub_topic(title_str, summary),
-            infer_affected(title_str, source_str, cat_str),
-            score,
-            impact_tier(score),
-            it.get("verification_status", ""),
-            it.get("cross_verification_status", ""),
-            it.get("corroborating_sources", ""),
-            it.get("claims_detected", ""),
+            str(it.get("category") or ""),
             source_str,
             (urlparse(url).hostname or "").replace("www.", ""),
             title_str,
-            infer_problem_solved(title_str, summary),
             summary,
+            extract_problem_sentence(summary),
+            extract_affected_entity(title_str, source_str),
+            "" if claims == "None" else claims,
+            str(it.get("cross_verification_status") or ""),
+            "" if corr.startswith("None") else corr,
             int(it.get("community_score") or 0),
             url,
             str(it.get("fetched_at") or "")[:19].replace("T", " "),
@@ -148,7 +113,7 @@ def main() -> None:
     targets = [Path(a) for a in sys.argv[1:]] or [Path(__file__).resolve().parent / "data" / "latest"]
     for d in targets:
         out = build_workbook(d)
-        print(f"[OK] Built single-sheet Excel -> {out}")
+        print(f"[OK] Built pure script-extracted Excel -> {out}")
 
 
 if __name__ == "__main__":
